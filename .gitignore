@@ -1,0 +1,47 @@
+# Certbot 状态、证书与私钥
+letsencrypt/
+.acme.sh/
+*.pem
+*.key
+*.crt
+*.cer
+*.der
+*.p12
+*.pfx
+*.jks
+*.p8
+
+# 本地环境、账号凭据与部署备份
+.env
+.env.*
+.ssh/
+id_rsa
+id_ed25519
+credentials
+credentials.*
+secrets/
+secrets.*
+.netrc
+_netrc
+.git-credentials
+.htpasswd
+password
+password.*
+passwords
+passwords.*
+*.local.conf
+*.bak
+
+# Caddy 运行数据与本地部署备份 / Caddy runtime data and local deployment backups
+**/.local/share/caddy/
+**/.config/caddy/
+caddy-data/
+caddy-config/
+backups/
+*.tar
+*.tar.gz
+*.tgz
+*.backup
+*.before-*
+*.token
+*.credentials
