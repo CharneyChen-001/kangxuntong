@@ -1,2 +1,4 @@
 # 部署脚本固定使用 Linux 换行 / Keep deployment scripts runnable on Linux.
 deploy/nginx/*.sh text eol=lf
+# 产品 PDF 保持原始字节 / Preserve product PDFs as binary files.
+website/datasheets/*.pdf binary
